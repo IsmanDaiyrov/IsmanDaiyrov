@@ -1,9 +1,31 @@
-<h1 align="center">Hey, I'm Isman 👨🏻‍💻</h1>
+<h1 align="center">Isman Daiyrov</h1>
+<h3 align="center">MSCS Student @ UT Dallas · Software Engineer</h3>
 
-<h2 align="center">CS Alumni @ Texas Tech University</h2>
+<p align="center">
+Building reliable, high-performance software for scale.
+</p>
 
-* ⚡️  Ex-Vice President of the [Google Developer Student Club](https://gdsc.community.dev/texas-tech-university/) at Texas Tech University
-* 👨🏻‍💻  Previously worked as a Software Engineer at [Paycom](https://www.paycom.com/) and interned at [Kiva](https://www.kiva.org/)
-* 🌱  Currently, I am learning system design architecture and principles
-* 📧  My email: [idaiyrov@gmail.com](mailto:idaiyrov@gmail.com)
-* ♟️  Fun fact: I have a 1700+ Blitz rating on [chess.com](https://www.chess.com/)
+<p align="center">
+<a href="https://idaiyrov.com/">Portfolio</a> ·
+<a href="https://www.linkedin.com/in/ismandaiyrov">LinkedIn</a> ·
+<a href="mailto:idaiyrov@gmail.com">Email</a>
+</p>
+
+---
+
+### About
+
+Currently pursuing my Master's in Computer Science at UT Dallas, deepening my expertise in system design and distributed architecture.
+
+Previously a Software Engineer at [Paycom](https://www.paycom.com/), where I designed and built REST APIs and client-facing features for a cloud-based HR and payroll platform used by thousands of businesses. Also interned at [Kiva](https://www.kiva.org/), working on backend infrastructure and user experience improvements.
+
+CS graduate (BS) of Texas Tech University, where I served as Vice President of the [Google Developer Student Club](https://gdsc.community.dev/texas-tech-university/), leading technical workshops for student developers.
+
+### Tech Stack
+
+`JavaScript` `TypeScript` `Python` `Java` · `React` `Node.js` · `REST APIs` · `SQL`
+
+### Contact
+
+📧 [idaiyrov@gmail.com](mailto:idaiyrov@gmail.com)
+🔗 [idaiyrov.com](https://idaiyrov.com/)
