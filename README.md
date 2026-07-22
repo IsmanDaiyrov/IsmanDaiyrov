@@ -23,7 +23,7 @@ CS graduate (BS) of Texas Tech University, where I served as Vice President of t
 
 ### Tech Stack
 
-`JavaScript` `TypeScript` `Python` `Java` · `React` `Node.js` · `REST APIs` · `SQL`
+`JavaScript` `TypeScript` `PHP` `Python` `Java` · `React` `Node.js` · `REST APIs` · `SQL`
 
 ### Contact
 
