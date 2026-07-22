@@ -15,11 +15,11 @@ Building reliable, high-performance software for scale.
 
 ### About
 
-Currently pursuing my Master's in Computer Science at UT Dallas, deepening my expertise in system design and distributed architecture.
+Currently pursuing my Master's in Computer Science at [UT Dallas](https://www.utdallas.edu/), deepening my expertise in system design and distributed architecture.
 
 Previously a Software Engineer at [Paycom](https://www.paycom.com/), where I designed and built REST APIs and client-facing features for a cloud-based HR and payroll platform used by thousands of businesses. Also interned at [Kiva](https://www.kiva.org/), working on backend infrastructure and user experience improvements.
 
-CS graduate (BS) of Texas Tech University, where I served as Vice President of the [Google Developer Student Club](https://gdsc.community.dev/texas-tech-university/), leading technical workshops for student developers.
+CS graduate (BS) of [Texas Tech University](https://www.ttu.edu/), where I served as Vice President of the [Google Developer Student Club](https://gdsc.community.dev/texas-tech-university/), leading technical workshops for student developers.
 
 ### Tech Stack
 
