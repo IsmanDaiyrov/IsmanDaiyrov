@@ -24,8 +24,3 @@ CS graduate (BS) of Texas Tech University, where I served as Vice President of t
 ### Tech Stack
 
 `JavaScript` `TypeScript` `PHP` `Python` `Java` · `React` `Node.js` · `REST APIs` · `SQL`
-
-### Contact
-
-📧 [idaiyrov@gmail.com](mailto:idaiyrov@gmail.com)
-🔗 [idaiyrov.com](https://idaiyrov.com/)
