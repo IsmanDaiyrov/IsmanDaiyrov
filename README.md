@@ -19,7 +19,7 @@ Currently pursuing my Master's in Computer Science at [UT Dallas](https://www.ut
 
 Previously a Software Engineer at [Paycom](https://www.paycom.com/), where I designed and built REST APIs and client-facing features for a cloud-based HR and payroll platform used by thousands of businesses. Also interned at [Kiva](https://www.kiva.org/), working on backend infrastructure and user experience improvements.
 
-CS graduate (BS) of [Texas Tech University](https://www.ttu.edu/), where I served as Vice President of the [Google Developer Student Club](https://gdsc.community.dev/texas-tech-university/), leading technical workshops for student developers.
+CS graduate (BS) of [Texas Tech University](https://www.ttu.edu/), where I served as Senior Vice President of the [Google Developer Student Club](https://gdsc.community.dev/texas-tech-university/), leading technical workshops for student developers.
 
 ### Tech Stack
 
