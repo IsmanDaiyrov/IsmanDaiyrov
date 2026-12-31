@@ -15,8 +15,8 @@ Seeking Summer 2027 SWE internships · Graduating May 2028
 
 ### Projects
 
-**[Pipeline](https://github.com/IsmanDaiyrov/Pipeline)**: Full-stack job application tracker with OAuth sign-in and Claude API integration. [Live site](https://pipelinetrack.dev/)<br>
-`React` `TypeScript` `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Claude API` `AWS S3`
+**[Pipeline](https://github.com/IsmanDaiyrov/Pipeline)** - Full-stack job application tracker with OAuth sign-in and Claude API integration.<br>
+Tech stack: `React` `TypeScript` `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Claude API` `AWS S3`
 
 ### Experience
 
